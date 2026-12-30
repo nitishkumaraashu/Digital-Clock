@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: #e9ecef;
+  color: #212529;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 360px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  text-align: center;
+}
+
+button {
+  height: 44px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  background: #f8f9fa;
+  color: #212529;
+  font-size: 16px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:hover {
+  background: #e2e6ea;
+}
+
+button:disabled {
+  color: #868e96;
+  background: #f8f9fa;
+  cursor: default;
+}
+
+.tabs,
+.controls {
+  display: flex;
+  gap: 8px;
+}
+
+.tabs button,
+.controls button {
+  flex: 1;
+}
+
+.tabs button[aria-pressed="true"],
+.primary {
+  background: #0b5ed7;
+  border-color: #0b5ed7;
+  color: #ffffff;
+}
+
+.tabs button[aria-pressed="true"]:hover,
+.primary:hover {
+  background: #0a4fb5;
+}
+
+.time {
+  margin: 28px 0 12px;
+  font-size: min(44px, 12vw);   /* smaller on narrow phones */
+  font-weight: bold;
+  /* Every digit gets the same width, so the time does not shake */
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.date {
+  margin: 0 0 20px;
+  color: #495057;
+  font-size: 18px;
+}
+
+.laps {
+  max-height: 200px;
+  margin: 16px 0 0;
+  padding: 0 0 0 40px;
+  overflow-y: auto;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.laps li {
+  padding: 8px 4px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.laps span {
+  float: right;
+  color: #495057;
+}
